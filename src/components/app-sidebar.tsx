@@ -3,6 +3,7 @@ import {
   FileUser,
   Inbox,
   LayoutDashboard,
+  LinkIcon,
   LogOut,
   UserRoundPen,
 } from "lucide-react";
@@ -25,12 +26,15 @@ import Link from "next/link";
 // Menu items.
 const items = [
   {
+    title: "landing Page",
+    url: "/",
+    icon: LayoutDashboard,
+  },
+  {
     title: "Properties",
     url: "/properties",
     icon: LayoutDashboard,
   },
-
- 
 ];
 
 export function AppSidebar() {
@@ -38,19 +42,26 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader>
         <Card>
-          <div className=" flex items-center gap-4 rounded-md border px-2 py-2">
+          <div>
             {/* <BellRing />
              */}
-            <Avatar>
-              <AvatarImage src="https://github.com/shadcn.png" />
-              <AvatarFallback>CN</AvatarFallback>
-            </Avatar>
-            <div className="flex-1 space-y-1">
-              <p className="text-sm font-medium leading-none ">Uzair Ahmed</p>
-              <p className="text-sm text-muted-foreground">Frontend Dev</p>
-            </div>
-            <LogOut></LogOut>
-            {/* <Switch /> */}
+            <a
+              href="https://www.uzairjukaku.com/"
+              target="_blank"
+              className=" flex items-center gap-4 rounded-md border px-2 py-2"
+            >
+              <Avatar>
+                <AvatarImage src="https://github.com/shadcn.png" />
+                <AvatarFallback>CN</AvatarFallback>
+              </Avatar>
+              <div className="flex-1 space-y-1">
+                <p className="text-sm font-medium leading-none ">Uzair Ahmed</p>
+                <p className="text-sm text-muted-foreground">Frontend Dev</p>
+              </div>
+
+              <LinkIcon></LinkIcon>
+              {/* <Switch /> */}
+            </a>
           </div>
           {/* <CardContent className="grid gap-4">
      
